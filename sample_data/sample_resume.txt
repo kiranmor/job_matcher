@@ -1,0 +1,11 @@
+Alex Morgan
+Frontend Developer
+
+Built React and TypeScript dashboards used by sales teams to track pipeline health.
+Improved page load time by 38% by optimizing bundle size, image delivery, and API calls.
+Created reusable component libraries with HTML, CSS, Jest tests, and GitHub CI workflows.
+Partnered with product managers, designers in Figma, and backend engineers using REST APIs.
+Experience with Node.js, PostgreSQL, analytics instrumentation, Agile delivery, and customer-facing product work.
+
+Education
+B.S. Computer Science

@@ -1,0 +1,10 @@
+We are hiring a Frontend Engineer to build customer-facing SaaS workflows.
+
+Required skills:
+React, TypeScript, JavaScript, HTML, CSS, REST API integration, Git, testing, and strong communication.
+
+Nice to have:
+Next.js, analytics, Figma, PostgreSQL, and CI/CD experience.
+
+The role involves improving performance, partnering with product and design, and shipping polished UI experiences.
+Bachelor's degree in Computer Science or equivalent experience preferred.

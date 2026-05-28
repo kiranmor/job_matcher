@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Job Matcher</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Resume job matcher workspace">
+        <header class="topbar">
+          <div class="hero-title">
+            <p class="eyebrow">Resume Job Matcher</p>
+            <h1>Score your resume against a job description.</h1>
+          </div>
+          <div class="status-chip" id="analysisState">Add resume and job</div>
+        </header>
+
+        <section class="input-grid" aria-label="Inputs">
+          <article class="input-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>Resume</h2>
+                <p id="resumeMeta">Paste text or upload a PDF/TXT resume.</p>
+              </div>
+              <label class="file-button" for="resumeFile" title="Upload resume PDF or text">
+                <span aria-hidden="true">↑</span>
+                <span>Upload</span>
+              </label>
+              <input id="resumeFile" type="file" accept=".pdf,.txt,.md,.text,application/pdf,text/plain" />
+            </div>
+            <textarea id="resumeText" spellcheck="true" placeholder="Paste resume text here..."></textarea>
+          </article>
+
+          <article class="input-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>Job Description</h2>
+                <p id="jobMeta">Paste text or upload a PDF/TXT job description.</p>
+              </div>
+              <label class="file-button" for="jobFile" title="Upload job description PDF or text">
+                <span aria-hidden="true">↑</span>
+                <span>Upload</span>
+              </label>
+              <input id="jobFile" type="file" accept=".pdf,.txt,.md,.text,application/pdf,text/plain" />
+            </div>
+            <textarea id="jobText" spellcheck="true" placeholder="Paste job description text here..."></textarea>
+          </article>
+        </section>
+
+        <section class="controls" aria-label="Analysis controls">
+          <button class="primary-action" id="analyzeButton" type="button">
+            <span aria-hidden="true">◆</span>
+            Analyze Match
+          </button>
+          <button class="ghost-action" id="sampleButton" type="button">Load Sample</button>
+          <button class="ghost-action" id="clearButton" type="button">Clear</button>
+        </section>
+
+        <section class="results-layout" id="results" aria-label="Results">
+          <article class="score-panel">
+            <div class="score-ring" aria-label="Overall match score">
+              <canvas id="scoreCanvas" width="260" height="260"></canvas>
+              <div class="score-center">
+                <span id="scoreValue">0</span>
+                <small>/100</small>
+              </div>
+            </div>
+            <div class="verdict">
+              <h2 id="verdictTitle">Ready when you are</h2>
+              <p id="verdictText">Paste text or upload PDF/TXT files, then run the analysis.</p>
+            </div>
+          </article>
+
+          <article class="breakdown-panel">
+            <h2>Score Breakdown</h2>
+            <div class="metric-list" id="metricList"></div>
+          </article>
+
+          <article class="insight-panel">
+            <div class="tabs" role="tablist" aria-label="Insight sections">
+              <button class="tab active" type="button" data-tab="matches">Matches</button>
+              <button class="tab" type="button" data-tab="gaps">Gaps</button>
+              <button class="tab" type="button" data-tab="suggestions">Suggestions</button>
+            </div>
+            <div class="tab-panel active" id="matchesPanel"></div>
+            <div class="tab-panel" id="gapsPanel"></div>
+            <div class="tab-panel" id="suggestionsPanel"></div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="app.js?v=8"></script>
+  </body>
+</html>
